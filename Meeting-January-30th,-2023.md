@@ -13,6 +13,8 @@ The following sections were drafted:
 
 **README updated based on grading rubric.**
 
-## Remaining
+## Todo
+- Finish README according to Spring 1 rubric
+- Repo requirements according to rubric
 
 
