@@ -1,1 +1,0 @@
-A log of SCRUM meetings.
