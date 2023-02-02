@@ -1,4 +1,4 @@
-Meeting Time: January 30th, 2023: 3:30–5:00pm
+Meeting Time: February 2rd, 2023: 12:30-1:45pm
 
 ## Accomplished
 
