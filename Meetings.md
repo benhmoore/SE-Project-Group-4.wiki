@@ -4,3 +4,4 @@ A log of SCRUM meetings.
 - [[Meeting January 30th, 2023]]
 - [[Meeting February 1st, 2023]]
 - [[Meeting February 2nd, 2023]]
+- [[Meeting February 6, 2023]]
