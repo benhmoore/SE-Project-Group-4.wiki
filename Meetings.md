@@ -7,12 +7,12 @@ A log of SCRUM meetings.
 - [[Meeting February 6, 2023]]
 
 ## February 13th, 2023
-Attended by: Ben, Maxwell
+Attended by: Ben, Maxwell;
 Duration: 1:00 hr
 - Worked on draft of System Architecture Diagram
 - Discussed plans for Sprint 2
 
 ## February 15th, 2023
-Attended by: Ben, Justin, Maxwell
+Attended by: Ben, Justin, Maxwell;
 Duration: 1:30 hr
 - Worked on Use Case Diagrams
