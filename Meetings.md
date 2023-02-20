@@ -16,3 +16,8 @@ Duration: 1:00 hr
 Attended by: Ben, Justin, Maxwell;
 Duration: 1:30 hr
 - Worked on Use Case Diagrams
+
+## February 20th, 2023
+Attended by: Ben, Justin, Maxwell; Duration: 1 hr
+- Finished Use Case Diagrams
+- Started on UML Class Modeling
