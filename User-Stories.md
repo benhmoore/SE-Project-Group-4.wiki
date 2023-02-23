@@ -42,8 +42,8 @@ _Requirement 4: An admin should be able to approve/block new user accounts and p
 ### Admins Should be able to Moderate Sellers (#12)
 As an Admin, I want to be able to allow and block Sellers so that I can maintain the safety of the website.
 
-### Admins Should be able to Moderate Products (#12)
+### Admins Should be able to Moderate Products (#13)
 As an Admin, I want to be able to moderate products available on the website so that I can maintain high standards.
 
-### Admins Should be able to Monitor Users (#12)
+### Admins Should be able to Monitor Users (#14)
 As an Admin, I want to be able to oversee the actions of users so that I can ensure security and resolve issues.
