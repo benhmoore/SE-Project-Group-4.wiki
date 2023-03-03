@@ -1,6 +1,6 @@
 A log of SCRUM meetings.
 
-## Meeting Log
+## Previous Meetings
 - [[Meeting January 30th, 2023]]
 - [[Meeting February 1st, 2023]]
 - [[Meeting February 2nd, 2023]]
@@ -26,3 +26,8 @@ Attended by: Ben, Justin, Maxwell; Duration: 1 hr
 Attended by: Ben, Maxwell, Prathyusha; Duration: 1 hr
 - Worked on Activity Diagrams
 - Worked on State Diagrams
+
+## March 2nd, 2023
+Attended by: Ben, Justin, Maxwell, Prathyusha; Duration: 30 min
+- Discussed progress on Activity and State Diagrams
+- Planned for next week
