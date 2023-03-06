@@ -31,3 +31,8 @@ Attended by: Ben, Maxwell, Prathyusha; Duration: 1 hr
 Attended by: Ben, Justin, Maxwell, Prathyusha; Duration: 30 min
 - Discussed progress on Activity and State Diagrams
 - Planned for next week
+
+## March 6th, 2023
+Attended by: Ben, Maxwell, Prathyusha; Duration 1 hr
+- Worked on Architecture Diagram
+- Worked on Component Diagrams
