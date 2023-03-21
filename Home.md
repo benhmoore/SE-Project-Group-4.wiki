@@ -4,7 +4,8 @@ Welcome to the se-project-group-04 wiki!
 * [[User Stories]]
 
 ## [[Sprint 2: Diagrams]]
-* Use Case Diagrams
+
+## [[Sprint 2: Task Breakdowns]]
 
 ## Meetings
 
