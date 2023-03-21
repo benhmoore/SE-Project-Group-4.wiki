@@ -14,6 +14,16 @@
 [[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/activity-9-11.png]]
 [[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/activity-12-14.png]]
 
+# Sequence Diagrams
+[[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/seq-1.png]]
+[[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/seq-2.png]]
+[[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/seq-3.png]]
+[[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/seq-4.png]]
+[[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/seq-5-8.png]]
+[[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/seq-9-11.png]]
+[[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/seq-12-14.png]]
+
+
 # Use Case Diagrams
 
 ## Buyer
