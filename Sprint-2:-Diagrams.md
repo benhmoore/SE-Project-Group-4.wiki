@@ -23,6 +23,11 @@
 [[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/seq-9-11.png]]
 [[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/seq-12-14.png]]
 
+# State Diagrams
+[[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/state-1-4.png]]
+[[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/state-5-8.png]]
+[[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/state-9-11.png]]
+[[https://github.com/benhmoore/SE-Project-Group-4/blob/main/docs/img/state-12-14.png]]
 
 # Use Case Diagrams
 
