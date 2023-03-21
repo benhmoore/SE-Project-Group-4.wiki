@@ -46,3 +46,57 @@
 4. Display a confirmation message after the return function is executed, with instructions and a return label.
 
 
+## Sellers Should be able to Add Products (#9)
+
+1. Create an “Add Product” option.
+2. Create a function that takes in information about the product.
+3. Allow a “Save and Exit” option.
+4. Display the product along with its information in the product listings.
+
+
+## Sellers Should be able to Sell Products (#10)
+
+1. Implement a “Edit Product Information” option.
+2. Allow the seller to enter in a price that is connected to the product. 
+3. Allow a “Save and Exit” option.
+4. Display the price of the product in the product’s information
+5. Create a function that enables the “add to cart” option if a product has a price attached to it.
+
+
+## Sellers Should be able to Receive Payments (#11)
+
+1. Create a “Payment Information” function for the seller.
+2. Implement a “Edit Payment Information” option.
+3. Connect the payment information with all of the seller’s products.
+4. Create a function that sends the payment from the buyer’s payment information to the seller’s payment information.
+
+
+## Admins Should be able to Moderate Sellers (#12)
+
+1. Create a search bar component.
+2. Implement a search function that takes in keywords.
+3. Display sellers in a list view, including seller history, name, and products.
+4. Implement pagination for search results.
+5. Implement a block and allow function that blocks and allows the specific seller.
+
+
+## Admins Should be able to Moderate Products (#13)
+
+1. Create a search bar component.
+2. Implement a display function that displays all of the products.
+3. Implement search filters and sorting options (e.g. price, date published, type).
+4. Display search results in a list view that includes all the products.
+5. Implement pagination for search results.
+6. Implement an add, delete, and modify function that allows the admin to modify the products.
+
+
+## Admins Should be able to Monitor Users (#14)
+
+1. Create a search bar component.
+2. Implement a search function that takes in keywords.
+3. Display search results in a list view, including user activity and name.
+4. Implement pagination for search results.
+5. Create user activity pages, accessible from the search results list, listing user activity, history, name, etc. 
+
+
+
