@@ -36,3 +36,8 @@ Attended by: Ben, Justin, Maxwell, Prathyusha; Duration: 30 min
 Attended by: Ben, Maxwell, Prathyusha; Duration 1 hr
 - Worked on Architecture Diagram
 - Worked on Component Diagrams
+
+## March 27th, 2023
+Attended by: Ben, Maxwell, Prathyusha, Justin; Duration 1 hr
+- Began development
+- Worked on implementing features and tests required for user authentication
