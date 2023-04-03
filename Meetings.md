@@ -41,3 +41,8 @@ Attended by: Ben, Maxwell, Prathyusha; Duration 1 hr
 Attended by: Ben, Maxwell, Prathyusha, Justin; Duration 1 hr
 - Began development
 - Worked on implementing features and tests required for user authentication
+
+## April 2nd, 2023
+Attended by: Ben, Maxwell, Prathyusha; Duration 30 minutes
+- Checked in on development
+- Worked on integration between frontend and backend
